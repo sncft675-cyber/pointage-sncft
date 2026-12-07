@@ -1,6 +1,13 @@
 {
-  "lastUpdated": "2026-12-07T08:15:42",
+  "lastUpdated": "2026-12-07T10:51:33",
   "months": [
+    {
+      "id": "decembre2026",
+      "label": "Décembre 2026",
+      "file": "indexdecembre2026.html",
+      "year": 2026,
+      "monthNum": 12
+    },
     {
       "id": "novembre2026",
       "label": "Novembre 2026",
